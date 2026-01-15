@@ -1,0 +1,1 @@
+- Leguaje de alto nivel: Estos son mas lentos, pero son mas faciles de escribir y leer. {son mas faciles de entender ya que pasan por muchas de traduccion}
